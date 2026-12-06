@@ -1,13 +1,15 @@
 <div align="center">
 
-# Muhammad Nabil Cahya Firdaus
+<a href="https://nabilcf.my.id">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Muhammad+Nabil+Cahya+Firdaus+%F0%9F%91%8B;Backend-Oriented+Full+Stack+Developer;Laravel+%E2%80%A2+Node.js+%E2%80%A2+NestJS+%E2%80%A2+Next.js;Building+Scalable+APIs+%26+Web+Apps" alt="Typing SVG" />
+</a>
 
-**Backend-oriented Full Stack Developer** · Semarang, Indonesia  
-Building reliable REST APIs, marketplace integrations, and end-to-end web applications.
+<br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nabilcf.my.id-0f172a?style=flat-square&logo=vercel&logoColor=white)](https://nabilcf.my.id)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mnabilcf-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mnabilcf/)
-[![Email](https://img.shields.io/badge/Email-mnabilcf14@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mnabilcf14@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nabilcf.my.id-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://nabilcf.my.id)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mnabilcf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mnabilcf/)
+[![Email](https://img.shields.io/badge/Email-mnabilcf14@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mnabilcf14@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=nexuzz14&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
@@ -15,18 +17,17 @@ Building reliable REST APIs, marketplace integrations, and end-to-end web applic
 
 ### About Me
 
-- 💼 **Web Developer Intern (Remote)** at **CV DBKLIK Indonesia** — engineering Laravel portals integrating Shopee & TikTok Shop Open APIs (`HMAC-SHA256` signing, cursor pagination, RBAC, Laravel Horizon background queues, and automated feature tests).
-- 🚀 **Backend Engineer Contributor** for **[Xolvon.com](https://xolvon.com/verify)** (*PT Xolvon Kehidupan Cerdas Abadi*, `XOL-DEV-2026-003`) — NestJS/TypeScript REST API, `JWT/Argon2`, Cloudflare D1/R2, and Playwright E2E tests.
+- 💼 **Web Developer Intern (Remote)** at **CV DBKLIK Indonesia** — engineering Laravel portals integrating Shopee & TikTok Shop Open APIs (`HMAC-SHA256`, RBAC, Laravel Horizon queues, & automated tests).
+- 🚀 **Backend Engineer Contributor** for **[Xolvon.com](https://xolvon.com/verify)** (*PT Xolvon Kehidupan Cerdas Abadi*, `XOL-DEV-2026-003`) — NestJS/TypeScript REST API, `JWT/Argon2`, Cloudflare D1/R2, & Playwright E2E.
 - 🎓 **Informatics Engineering Undergraduate** at **Universitas Negeri Semarang (UNNES)** · **BNSP Certified Junior Programmer** · **Google Cybersecurity Professional**.
 
 ---
 
 ### Tech Stack
 
-- **Backend:** PHP · Laravel · Livewire · Node.js · NestJS · Express.js · TypeScript · REST APIs · Sanctum · RBAC · Laravel Horizon
-- **Frontend:** React · Next.js · JavaScript · Blade · Flutter · Dart · Tailwind CSS
-- **Data, Cloud & Automation:** MySQL · PostgreSQL · SQLite · Supabase · Cloudflare D1/R2 · Convex · Clerk · n8n · Docker
-- **Testing & Tooling:** PHPUnit · Playwright · pgTAP · Vitest · Git · Postman
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,express,ts,js,react,nextjs,flutter,dart,tailwind,mysql,postgres,sqlite,supabase,cloudflare,docker,git,postman,vitest&perline=11" alt="Tech Stack Icons" />
+</div>
 
 ---
 
@@ -42,10 +43,23 @@ Building reliable REST APIs, marketplace integrations, and end-to-end web applic
 
 ---
 
-### Certifications
+### GitHub Stats & Activity
 
-- **Certificate of Contribution — Backend Engineer** (`XOL-DEV-2026-003`), PT Xolvon Kehidupan Cerdas Abadi *(Dec 2026)*
-- **Front-End Web Development**, Dicoding *(Jan 2026)*
-- **Google Cybersecurity Professional Certificate**, Coursera *(Nov 2025)*
-- **AWS Back-End Academy (Cloud, Gen AI, JavaScript)**, Dicoding *(Aug 2025)*
-- **Junior Programmer (Junior Coder)**, BNSP *(Jul 2025)*
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nexuzz14&show_icons=true&theme=transparent&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="Nabil GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nexuzz14&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=nexuzz14&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nexuzz14/nexuzz14/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nexuzz14/nexuzz14/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/nexuzz14/nexuzz14/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
